@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fabian's Anniversary Invitation ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff7ed, #fdf2f8);
+    color: #333;
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+p {
+    max-width: 750px;
+    line-height: 1.8;
+    font-size: 1.15rem;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 999px;
+    background: #e11d48;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+.counter {
+    margin-top: 25px;
+    font-size: 1.4rem;
+    color: #be123c;
+}
+
+.timeline {
+    display: grid;
+    gap: 25px;
+    width: min(900px, 100%);
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.emoji {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.message {
+    background: white;
+    max-width: 850px;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.map-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    text-decoration: none;
+    background: #fdf2f8;
+    color: #be123c;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.map-button:hover {
+    transform: scale(1.05);
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<section id="welcome">
+
+```
+<h1>❤️ For Fabian ❤️</h1>
+
+<p>
+    One year ago, on June 20th, two people met for coffee at Coffee Station Groningen.
+    Neither of them knew that a simple coffee date would become the beginning of something beautiful.
+</p>
+
+<div class="counter" id="daysCounter"></div>
+
+<button onclick="showInvitation()">
+    Open Your Invitation
+</button>
+```
+
+</section>
+
+<section id="invitation" class="hidden">
+
+```
+<h1 class="fade-in">🎉 Anniversary Adventure 🎉</h1>
+
+<p class="fade-in">
+    You are officially invited to celebrate one year since our first date.
+    A small adventure has been prepared especially for you.
+</p>
+
+<button onclick="showTimeline()">
+    Reveal the Plan
+</button>
+```
+
+</section>
+
+<section id="timelineSection" class="hidden">
+
+```
+<h1>✨ Saturday, June 20 ✨</h1>
+
+<div class="timeline">
+
+    <div class="card">
+        <div class="emoji">☕</div>
+        <h2>Back Where It Started</h2>
+
+        <p>
+            We'll begin with coffee at the place where we first met.
+            A return to the beginning of our story.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Coffee+Station+Groningen"
+           target="_blank"
+           class="map-button">
+           ☕ Return to June 20, 2025
+        </a>
+    </div>
+
+    <div class="card">
+        <div class="emoji">🥡</div>
+        <h2>Our Favorite Takeaway</h2>
+
+        <p>
+            Chinese takeaway from our favorite place.
+            Because some traditions are worth keeping.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="emoji">🎬</div>
+        <h2>Movie Night</h2>
+
+        <p>
+            A cinema date to end the evening together and create one more memory.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="emoji">❤️</div>
+        <h2>The Best Part</h2>
+
+        <p>
+            Spending the day with you.
+        </p>
+    </div>
+
+</div>
+
+<button onclick="showFinalMessage()">
+    One More Thing...
+</button>
+```
+
+</section>
+
+<section id="finalSection" class="hidden">
+
+```
+<div class="message fade-in">
+
+    <h1>💌 A Note For You</h1>
+
+    <p>
+        One year ago, I had no idea how important you would become to me.
+    </p>
+
+    <br>
+
+    <p>
+        Thank you for every laugh, every conversation, every adventure,
+        every movie night, and every ordinary day that became special
+        simply because you were there.
+    </p>
+
+    <br>
+
+    <p>
+        From Coffee Station Groningen to all the memories we've made since,
+        I wouldn't want this story with anyone else.
+    </p>
+
+    <br>
+
+    <p>
+        This anniversary isn't really about coffee, takeaway, or movies.
+        It's about celebrating us.
+    </p>
+
+    <br>
+
+    <p>
+        And I can't wait to spend Saturday with you.
+    </p>
+
+    <br><br>
+
+    <h2>Love,</h2>
+    <h2>Konstantina ❤️</h2>
+
+</div>
+```
+
+</section>
+
+<script>
+
+const startDate = new Date("2025-06-20");
+const today = new Date();
+
+const diffTime = today - startDate;
+const daysTogether = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+document.getElementById("daysCounter").innerHTML =
+    `✨ ${daysTogether} days since our first date ✨`;
+
+function showInvitation() {
+    document.getElementById("welcome").classList.add("hidden");
+    document.getElementById("invitation").classList.remove("hidden");
+    window.scrollTo(0,0);
+}
+
+function showTimeline() {
+    document.getElementById("invitation").classList.add("hidden");
+    document.getElementById("timelineSection").classList.remove("hidden");
+    window.scrollTo(0,0);
+}
+
+function showFinalMessage() {
+    document.getElementById("timelineSection").classList.add("hidden");
+    document.getElementById("finalSection").classList.remove("hidden");
+    window.scrollTo(0,0);
+}
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+</html>
